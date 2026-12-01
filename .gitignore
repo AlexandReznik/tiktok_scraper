@@ -1,0 +1,21 @@
+# virtualenv
+.venv/
+venv/
+
+# persistent browser profile (cookies, tokens, cache)
+.browser_profile/
+
+# raw API dumps (--dump-raw)
+output/raw_responses/
+
+# python
+__pycache__/
+*.py[cod]
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# local secrets
+.env
